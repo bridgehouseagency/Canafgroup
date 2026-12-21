@@ -122,9 +122,9 @@ html:not([data-lang=fr]) [data-l=fr],html[data-lang=fr] [data-l=en]{display:none
 .stat span{display:block;margin-top:8px}
 
 /* Services */
-.svc{display:grid;grid-template-columns:72px minmax(0,1fr);gap:20px;align-items:start}
-.svc .ico{width:72px;height:72px;border-radius:18px;display:grid;place-items:center;background:var(--sand)}
-.svc .ico svg{width:40px;height:40px;stroke:var(--brown);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc{display:grid;grid-template-columns:88px minmax(0,1fr);gap:22px;align-items:start}
+.svc .ico{width:88px;height:88px;border-radius:20px;display:grid;place-items:center;background:var(--sand)}
+.svc .ico svg{width:60px;height:60px;stroke:#99550b;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
 .pillars{counter-reset:p}
 .pillar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px;padding:32px 0;border-top:1px solid var(--line)}
 .pillar h3{font-size:28px}
