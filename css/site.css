@@ -225,3 +225,9 @@ fieldset input{width:auto;min-height:0}
 .num-art{aspect-ratio:2/1;display:grid;place-items:center;background:var(--red);color:#fff;font:800 clamp(44px,6vw,64px) Outfit,sans-serif}
 .page-hero .kicker{color:var(--red)}
 .timeline .tl-body img{max-height:440px;width:auto;justify-self:start}
+
+/* Areas of action icon row (Welcome page) */
+.areas{list-style:none;margin:56px 0 0;padding:32px 0 0;border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:24px;text-align:center}
+.areas a{display:grid;justify-items:center;gap:12px;color:var(--ink);text-decoration:none;font:600 18px/1.25 Outfit,sans-serif;padding:8px;border-radius:12px}
+.areas a:hover{background:var(--sand)}
+.areas img{width:88px;height:88px;object-fit:contain}
