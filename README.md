@@ -77,3 +77,7 @@ Dates to confirm: the Africa Study Group conference is listed as October 2024, a
 ## Images
 
 Images in `img/` were copied from the current canafgroup.org and resized for the web. Replace any with higher-resolution originals using the same file name.
+
+## Hosting (GitHub Pages)
+
+The site is served by GitHub Pages at https://canafgroup.org (see the `CNAME` file). Old WordPress addresses such as `/services/` or `/may-2025/` have small redirect pages in folders of the same name, so existing links keep working.
