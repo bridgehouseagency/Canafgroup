@@ -241,3 +241,5 @@ fieldset input{width:auto;min-height:0}
 
 img.photo{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+
+[hidden]{display:none!important}
