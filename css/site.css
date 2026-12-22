@@ -238,3 +238,6 @@ fieldset input{width:auto;min-height:0}
 .areas a{display:grid;justify-items:center;gap:12px;color:var(--ink);text-decoration:none;font:600 18px/1.25 Outfit,sans-serif;padding:8px;border-radius:12px}
 .areas a:hover{background:var(--sand)}
 .areas img{width:88px;height:88px;object-fit:contain}
+
+img.photo{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
