@@ -47,7 +47,7 @@ Each year is a `<div class="year-panel" id="y2026">` with a matching button at t
 
 The contact, volunteer, Youth Network and partnership forms send through [Web3Forms](https://web3forms.com) to info@canafgroup.org. They post in the background, show "Sending…", then a clear success or error message; if sending fails or takes more than 15 seconds, visitors are asked to email info@canafgroup.org.
 
-Setup: create an access key at web3forms.com with info@canafgroup.org, then replace `PASTE-WEB3FORMS-ACCESS-KEY` in `contact.html` and `get-involved.html` (4 places). For a copy to germaine.basita@canafgroup.org, either add a forwarding rule in the info@ mailbox (free), or add her as a recipient on a paid Web3Forms plan.
+Setup: create an access key at web3forms.com with info@canafgroup.org, then put the key in the `access_key` field of each form in `contact.html` and `get-involved.html` (4 places). For a copy to germaine.basita@canafgroup.org, either add a forwarding rule in the info@ mailbox (free), or add her as a recipient on a paid Web3Forms plan.
 
 ## Content still to provide
 
@@ -83,3 +83,5 @@ Images in `img/` were copied from the current canafgroup.org and resized for the
 ## Hosting (GitHub Pages)
 
 The site is served by GitHub Pages at https://canafgroup.org (see the `CNAME` file). Old WordPress addresses such as `/services/` or `/may-2025/` have small redirect pages in folders of the same name, so existing links keep working.
+
+When you change `css/site.css` or `js/site.js`, bump the `?v=` date on their links in every page so browsers load the new copy.
