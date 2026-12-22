@@ -243,3 +243,6 @@ img.photo{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radiu
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
 
 [hidden]{display:none!important}
+.form-msg.ok{background:#e6f4ea;border-color:#9bd3ab;color:#14532d}
+.form-msg.err{background:#fde8ea;border-color:#f0a3ad;color:#7d0c20}
+button[disabled]{opacity:.6;cursor:wait}

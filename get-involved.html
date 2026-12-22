@@ -72,29 +72,29 @@
   <p data-l="en">A space for young African Canadians to build leadership skills, find mentors and connect with their cultural roots. Leave your email to hear when the first session is and to register.</p>
   <p data-l="fr">Un espace où les jeunes Canadiens d’origine africaine développent leur leadership, trouvent des mentors et se relient à leurs racines culturelles. Laissez votre courriel pour connaître la date de la première séance et vous inscrire.</p>
 </div>
-<form data-form="youth" action="https://formsubmit.co/info@canafgroup.org" method="POST" class="card" style="color:var(--ink)">
-  <input type="hidden" name="_cc" value="germaine.basita@canafgroup.org">
-  <input type="hidden" name="_subject" value="New Youth Network sign-up">
-  <input type="hidden" name="_template" value="table">
-  <input type="hidden" name="_next" value="https://canafgroup.org/thanks.html">
-  <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+<form data-form="youth" action="https://api.web3forms.com/submit" method="POST" class="card" style="color:var(--ink)">
+  <!-- Web3Forms: paste the access key from web3forms.com (sent to info@canafgroup.org) -->
+  <input type="hidden" name="access_key" value="PASTE-WEB3FORMS-ACCESS-KEY">
+  <input type="hidden" name="subject" value="New Youth Network sign-up">
+  <input type="hidden" name="from_name" value="canafgroup.org">
+  <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
   <label for="y-name"><span data-l="en">Name</span><span data-l="fr">Nom</span><input id="y-name" name="name" autocomplete="name" required></label>
   <label for="y-email"><span data-l="en">Email</span><span data-l="fr">Courriel</span><input id="y-email" name="email" type="email" autocomplete="email" required></label>
   <label for="y-age"><span data-l="en">Age group</span><span data-l="fr">Groupe d’âge</span><select id="y-age" name="age"><option value="">—</option><option>15–17</option><option>18–24</option><option>25–30</option></select></label>
   <button class="btn" type="submit"><span data-l="en">Notify me</span><span data-l="fr">M’informer</span></button>
-  <p class="form-msg" role="status" tabindex="-1" hidden><span data-l="en">This form is not connected yet. Please email your details to info@canafgroup.org.</span><span data-l="fr">Ce formulaire n’est pas encore relié. Veuillez envoyer vos renseignements à info@canafgroup.org.</span></p>
+  <p class="form-msg" role="status" tabindex="-1" hidden></p>
 </form>
 </div></section>
 
 <section class="band" id="volunteer"><div class="wrap grid g2">
 <div><h2 data-l="en">Volunteer form</h2><h2 data-l="fr">Formulaire de bénévolat</h2>
 <p data-l="en">Tell us about yourself and how you would like to help. We will contact you.</p><p data-l="fr">Parlez-nous de vous et de la façon dont vous souhaitez aider. Nous communiquerons avec vous.</p></div>
-<form data-form="volunteer" action="https://formsubmit.co/info@canafgroup.org" method="POST">
-  <input type="hidden" name="_cc" value="germaine.basita@canafgroup.org">
-  <input type="hidden" name="_subject" value="New volunteer application">
-  <input type="hidden" name="_template" value="table">
-  <input type="hidden" name="_next" value="https://canafgroup.org/thanks.html">
-  <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+<form data-form="volunteer" action="https://api.web3forms.com/submit" method="POST">
+  <!-- Web3Forms: paste the access key from web3forms.com (sent to info@canafgroup.org) -->
+  <input type="hidden" name="access_key" value="PASTE-WEB3FORMS-ACCESS-KEY">
+  <input type="hidden" name="subject" value="New volunteer application">
+  <input type="hidden" name="from_name" value="canafgroup.org">
+  <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
   <label for="v-name"><span data-l="en">Name *</span><span data-l="fr">Nom *</span><input id="v-name" name="name" autocomplete="name" required></label>
   <div class="row2">
     <label for="v-email"><span data-l="en">Email *</span><span data-l="fr">Courriel *</span><input id="v-email" name="email" type="email" autocomplete="email" required></label>
@@ -107,7 +107,7 @@
   <label for="v-area"><span data-l="en">Area of interest *</span><span data-l="fr">Domaine d’intérêt *</span><select id="v-area" name="area" required><option value="">—</option>
     <option value="events">Events / Événements</option><option value="research">Research / Recherche</option><option value="communications">Communications</option><option value="youth">Youth mentoring / Mentorat jeunesse</option><option value="fundraising">Fundraising / Collecte de fonds</option><option value="other">Other / Autre</option></select></label>
   <button class="btn" type="submit"><span data-l="en">Send</span><span data-l="fr">Envoyer</span></button>
-  <p class="form-msg" role="status" tabindex="-1" hidden><span data-l="en">This form is not connected yet. Please email your details to info@canafgroup.org.</span><span data-l="fr">Ce formulaire n’est pas encore relié. Veuillez envoyer vos renseignements à info@canafgroup.org.</span></p>
+  <p class="form-msg" role="status" tabindex="-1" hidden></p>
 </form>
 </div></section>
 
@@ -122,12 +122,12 @@
     <div class="tier"><b>$20</b><span data-l="en">Student, per year</span><span data-l="fr">Étudiant, par année</span></div>
   </div>
 </div>
-<form data-form="partner" action="https://formsubmit.co/info@canafgroup.org" method="POST">
-  <input type="hidden" name="_cc" value="germaine.basita@canafgroup.org">
-  <input type="hidden" name="_subject" value="New partnership request">
-  <input type="hidden" name="_template" value="table">
-  <input type="hidden" name="_next" value="https://canafgroup.org/thanks.html">
-  <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+<form data-form="partner" action="https://api.web3forms.com/submit" method="POST">
+  <!-- Web3Forms: paste the access key from web3forms.com (sent to info@canafgroup.org) -->
+  <input type="hidden" name="access_key" value="PASTE-WEB3FORMS-ACCESS-KEY">
+  <input type="hidden" name="subject" value="New partnership request">
+  <input type="hidden" name="from_name" value="canafgroup.org">
+  <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
   <label for="p-name"><span data-l="en">Contact name *</span><span data-l="fr">Nom de la personne-ressource *</span><input id="p-name" name="name" autocomplete="name" required></label>
   <label for="p-org"><span data-l="en">Organization</span><span data-l="fr">Organisme</span><input id="p-org" name="organization" autocomplete="organization"></label>
   <div class="row2">
@@ -142,7 +142,7 @@
   </fieldset>
   <label for="p-msg"><span data-l="en">How would you like to partner?</span><span data-l="fr">Comment souhaitez-vous collaborer?</span><textarea id="p-msg" name="message"></textarea></label>
   <button class="btn" type="submit"><span data-l="en">Send partnership request</span><span data-l="fr">Envoyer la demande</span></button>
-  <p class="form-msg" role="status" tabindex="-1" hidden><span data-l="en">This form is not connected yet. Please email your details to info@canafgroup.org.</span><span data-l="fr">Ce formulaire n’est pas encore relié. Veuillez envoyer vos renseignements à info@canafgroup.org.</span></p>
+  <p class="form-msg" role="status" tabindex="-1" hidden></p>
 </form>
 </div></section>
 </main>

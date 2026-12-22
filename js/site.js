@@ -131,14 +131,31 @@
     g.querySelector('.progress').setAttribute('aria-valuenow', pct);
   });
 
-  // Forms: no form service is connected yet, so say so plainly instead of pretending to send.
+  // Forms: sent in the background to the form service in each form's action.
+  // Visitors always get a clear result; if sending fails or takes over 15 s they are told to email us.
+  const MSG = {
+    sending: ['Sending…', 'Envoi en cours…'],
+    ok: ['Thank you! Your message was sent. We will get back to you soon.', 'Merci! Votre message a été envoyé. Nous vous répondrons bientôt.'],
+    fail: ['Sorry, your message could not be sent. Please email us at info@canafgroup.org.', 'Désolé, votre message n’a pas pu être envoyé. Écrivez-nous à info@canafgroup.org.'],
+  };
   document.querySelectorAll('form[data-form]').forEach(f => {
-    f.addEventListener('submit', e => {
-      if (f.getAttribute('action')) return; // a real endpoint was configured
+    const m = f.querySelector('.form-msg'), btn = f.querySelector('[type=submit]');
+    const show = (k, cls) => { m.innerHTML = t(...MSG[k]); m.className = 'form-msg ' + (cls || ''); m.hidden = false; };
+    f.addEventListener('submit', async e => {
       e.preventDefault();
-      const m = f.querySelector('.form-msg');
-      m.hidden = false;
-      m.focus();
+      if (!f.action || /PASTE-/.test(f.innerHTML)) { show('fail', 'err'); m.focus(); return; }
+      btn.disabled = true; show('sending');
+      const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 15000);
+      try {
+        const r = await fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' }, signal: ctl.signal });
+        const d = await r.json().catch(() => ({}));
+        if (!r.ok || d.success === false || d.success === 'false') throw new Error(d.message || r.status);
+        f.reset(); show('ok', 'ok');
+      } catch (err) {
+        show('fail', 'err');
+      } finally {
+        clearTimeout(timer); btn.disabled = false; m.focus();
+      }
     });
   });
 }
