@@ -22,32 +22,30 @@
 
 <section class="band" id="donate"><div class="wrap">
 <h2 data-l="en">Donate</h2><h2 data-l="fr">Faire un don</h2>
-<div class="grid g2" style="margin-top:20px">
-  <div class="goal" data-goal="10000" data-raised="3250">
+<div class="grid" style="margin-top:20px;max-width:760px">
+  <!-- Hidden until the real goal is set: update data-goal and data-raised, then remove hidden. -->
+  <div class="goal" data-goal="10000" data-raised="3250" hidden>
     <h3 data-l="en">Burundi school supplies goal</h3><h3 data-l="fr">Objectif : fournitures scolaires au Burundi</h3>
-    <p class="note-todo" data-l="en">Sample figures for review. Set the real goal and amount raised in data-goal and data-raised.</p>
-    <p class="note-todo" data-l="fr">Chiffres d’exemple pour révision. Indiquer l’objectif réel et le montant amassé dans data-goal et data-raised.</p>
     <div class="progress" role="progressbar" aria-label="Amount raised toward the goal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
     <div class="nums"><span><span data-raised-out></span> <span data-l="en">raised</span><span data-l="fr">amassés</span></span><span><span data-l="en">Goal:</span><span data-l="fr">Objectif :</span> <span data-goal-out></span></span></div>
     <p style="margin-top:8px"><b data-left-out></b> <span data-l="en">left to reach the goal</span><span data-l="fr">pour atteindre l’objectif</span></p>
   </div>
   <div class="zeffy" id="zeffy">
-    <h3 data-l="en">Give online with Zeffy</h3><h3 data-l="fr">Donner en ligne avec Zeffy</h3>
-    <p data-l="en">Donate directly on this page, set up a monthly gift, choose a specific project and receive an automatic confirmation by email. Zeffy is free for eligible nonprofits, so 100% of your gift goes to our work.</p>
-    <p data-l="fr">Donnez directement sur cette page, mettez en place un don mensuel, choisissez un projet précis et recevez une confirmation automatique par courriel. Zeffy est gratuit pour les organismes admissibles : 100 % de votre don va à notre travail.</p>
+    <h3 data-l="en">How to give</h3><h3 data-l="fr">Comment donner</h3>
+    <!-- Show this Zeffy text again once the Zeffy embed is pasted below. -->
+    <p data-l="en" hidden>Donate directly on this page, set up a monthly gift, choose a specific project and receive an automatic confirmation by email. Zeffy is free for eligible nonprofits, so 100% of your gift goes to our work.</p>
+    <p data-l="fr" hidden>Donnez directement sur cette page, mettez en place un don mensuel, choisissez un projet précis et recevez une confirmation automatique par courriel. Zeffy est gratuit pour les organismes admissibles : 100 % de votre don va à notre travail.</p>
     <!-- ZEFFY: once the Zeffy account is set up, replace this block with the embed code from Zeffy (Share > Embed). -->
-    <p class="note-todo" data-l="en">To set up: create the Zeffy donation form and paste its embed code here.</p>
-    <p class="note-todo" data-l="fr">À configurer : créer le formulaire de don Zeffy et coller son code d’intégration ici.</p>
-    <p data-l="en" style="margin-top:12px"><b>Other ways to give:</b> Interac e-Transfer or PayPal to info@canafgroup.org</p>
-    <p data-l="fr" style="margin-top:12px"><b>Autres façons de donner :</b> virement Interac ou PayPal à info@canafgroup.org</p>
+    <p data-l="en" style="margin-top:12px">Send an Interac e-Transfer or a PayPal payment to <b>info@canafgroup.org</b>. In your message, tell us if you want to support a specific project, such as the Burundi school.</p>
+    <p data-l="fr" style="margin-top:12px">Envoyez un virement Interac ou un paiement PayPal à <b>info@canafgroup.org</b>. Dans votre message, indiquez si vous souhaitez soutenir un projet précis, comme l’école au Burundi.</p>
   </div>
 </div>
 <h3 style="margin-top:40px" data-l="en">What your gift can do</h3><h3 style="margin-top:40px" data-l="fr">Ce que votre don peut accomplir</h3>
 <div class="tiers">
   <div class="tier"><b>$15</b><span data-l="en">buys 3 notebooks for a child</span><span data-l="fr">achète 3 cahiers pour un enfant</span></div>
-  <div class="tier"><b>$50</b><span data-l="en">school supplies for a student (to confirm)</span><span data-l="fr">des fournitures pour un élève (à confirmer)</span></div>
-  <div class="tier"><b>$100</b><span data-l="en">learning materials for a classroom (to confirm)</span><span data-l="fr">du matériel pour une classe (à confirmer)</span></div>
-  <div class="tier"><b>$200</b><span data-l="en">to confirm</span><span data-l="fr">à confirmer</span></div>
+  <div class="tier" hidden><b>$50</b><span data-l="en">school supplies for a student (to confirm)</span><span data-l="fr">des fournitures pour un élève (à confirmer)</span></div>
+  <div class="tier" hidden><b>$100</b><span data-l="en">learning materials for a classroom (to confirm)</span><span data-l="fr">du matériel pour une classe (à confirmer)</span></div>
+  <div class="tier" hidden><b>$200</b><span data-l="en">to confirm</span><span data-l="fr">à confirmer</span></div>
 </div>
 </div></section>
 
@@ -109,8 +107,8 @@
   <p data-l="en">Organizations, individuals and students who share our values can join as members and partners: co-host events, support projects and share expertise.</p>
   <p data-l="fr">Les organismes, particuliers et étudiants qui partagent nos valeurs peuvent devenir membres et partenaires : coorganiser des événements, soutenir des projets et partager leur expertise.</p>
   <div class="tiers" style="margin-top:20px">
-    <div class="tier"><b>$100</b><span data-l="en">Organization, per year</span><span data-l="fr">Organisme, par année</span></div>
-    <div class="tier"><b>$50</b><span data-l="en">Individual, per year</span><span data-l="fr">Particulier, par année</span></div>
+    <div class="tier" hidden><b>$100</b><span data-l="en">Organization, per year</span><span data-l="fr">Organisme, par année</span></div>
+    <div class="tier" hidden><b>$50</b><span data-l="en">Individual, per year</span><span data-l="fr">Particulier, par année</span></div>
     <div class="tier"><b>$20</b><span data-l="en">Student, per year</span><span data-l="fr">Étudiant, par année</span></div>
   </div>
 </div>
