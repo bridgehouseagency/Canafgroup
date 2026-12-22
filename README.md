@@ -45,7 +45,9 @@ Each year is a `<div class="year-panel" id="y2026">` with a matching button at t
 
 ## Forms
 
-The contact, volunteer, Youth Network and partnership forms have no server yet. Until one is connected they tell the visitor to email info@canafgroup.org, and they never claim a message was sent. To connect a form service (for example Formspree, Netlify Forms or Zeffy for paid memberships), add its address as the form's `action` with `method="post"`.
+The contact, volunteer, Youth Network and partnership forms send through [FormSubmit](https://formsubmit.co) (free, no account) to info@canafgroup.org, with a copy (`_cc`) to germaine.basita@canafgroup.org. After sending, visitors land on `thanks.html`.
+
+First-time setup: the first submission sends an activation email to info@canafgroup.org; click the link in it. FormSubmit then offers a random alias for the address; replace `info@canafgroup.org` in each form's `action` with that alias so the address is not visible in the page source.
 
 ## Content still to provide
 
