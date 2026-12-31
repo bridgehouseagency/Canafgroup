@@ -77,7 +77,7 @@
           <div>
             <h4>${t('Canada For Africa Group', 'Groupe Canada pour l’Afrique')}</h4>
             <p>${t('Changing the world, from Canada to Africa.', 'Changer le monde, du Canada à l’Afrique.')}</p>
-            <p>Saint Paul University<br>223 Main St, Ottawa ON K1S 1C4</p>
+            <p>BOX 83-223 MAIN STREET<br>Ottawa, ON K1S 1C4</p>
           </div>
           <div>
             <h4>${t('Explore', 'Explorer')}</h4>
