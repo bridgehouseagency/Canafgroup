@@ -2,10 +2,10 @@
    The header and footer live here once, so every page stays in step. */
 {
   const NAV = [
-    ['index.html', 'Welcome', 'Accueil'],
+    // A fourth item lists dropdown links shown under that menu item.
+    ['index.html', 'About', 'À propos', [['team.html', 'Team', 'Équipe']]],
     ['services.html', 'Services', 'Services'],
     ['projects.html', 'Projects & Impact', 'Projets et impact'],
-    ['team.html', 'Team', 'Équipe'],
     ['diaspora-corner.html', 'The Diaspora Corner', 'Le Coin de la Diaspora'],
     ['events.html', 'Events & Involvement', 'Événements et engagement'],
     ['news.html', 'News', 'Actualités'],
@@ -43,12 +43,25 @@
       </div>
       <nav class="nav" id="nav" aria-label="Main">
         <div class="wrap">
-          ${NAV.map(([h, en, fr]) => `<a href="${h}"${h === page ? ' aria-current="page"' : ''}>${t(en, fr)}</a>`).join('')}
+          ${NAV.map(([h, en, fr, sub]) => {
+            const link = `<a href="${h}"${h === page ? ' aria-current="page"' : ''}>${t(en, fr)}</a>`;
+            if (!sub) return link;
+            const inSub = sub.some(s => s[0] === page);
+            return `<div class="dd${inSub ? ' active' : ''}">${link}<button type="button" class="dd-btn" aria-expanded="false" aria-label="${en} menu"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></button>
+              <div class="dd-menu">${sub.map(([sh, sen, sfr]) => `<a href="${sh}"${sh === page ? ' aria-current="page"' : ''}>${t(sen, sfr)}</a>`).join('')}</div></div>`;
+          }).join('')}
           <a class="donate-m" href="get-involved.html">${t('Donate & Get Involved', 'Donner et s’impliquer')}</a>
         </div>
       </nav>
       </div>`;
     const btn = head.querySelector('.menu-btn'), nav = head.querySelector('.nav');
+    head.querySelectorAll('.dd-btn').forEach(b => b.addEventListener('click', () => {
+      const dd = b.parentElement, open = !dd.classList.contains('open');
+      head.querySelectorAll('.dd.open').forEach(d => { d.classList.remove('open'); d.querySelector('.dd-btn').setAttribute('aria-expanded', 'false'); });
+      dd.classList.toggle('open', open); b.setAttribute('aria-expanded', open);
+    }));
+    document.addEventListener('click', e => { if (!e.target.closest('.dd')) head.querySelectorAll('.dd.open').forEach(d => { d.classList.remove('open'); d.querySelector('.dd-btn').setAttribute('aria-expanded', 'false'); }); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') head.querySelectorAll('.dd.open').forEach(d => { d.classList.remove('open'); d.querySelector('.dd-btn').setAttribute('aria-expanded', 'false'); d.querySelector('.dd-btn').focus(); }); });
     btn.addEventListener('click', () => {
       const open = nav.classList.toggle('open');
       btn.setAttribute('aria-expanded', open);
@@ -68,7 +81,7 @@
           </div>
           <div>
             <h4>${t('Explore', 'Explorer')}</h4>
-            <ul>${NAV.slice(1, 7).map(([h, en, fr]) => `<li><a href="${h}">${t(en, fr)}</a></li>`).join('')}</ul>
+            <ul>${NAV.flatMap(([h, en, fr, sub]) => [[h, en, fr], ...(sub || [])]).filter(([h]) => !['contact.html'].includes(h)).map(([h, en, fr]) => `<li><a href="${h}">${t(en, fr)}</a></li>`).join('')}</ul>
           </div>
           <div>
             <h4>${t('Get involved', 'S’impliquer')}</h4>
