@@ -272,3 +272,8 @@ button[disabled]{opacity:.6;cursor:wait}
 .page-hero .intro ul{margin:0 0 16px;padding-left:22px}
 .page-hero .intro li{margin:4px 0}
 .page-hero .intro a{color:var(--red);text-decoration:underline}
+
+/* Photo row inside a timeline entry */
+.timeline .tl-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px;max-width:900px}
+.timeline .tl-photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
+@media(max-width:600px){.timeline .tl-photos{grid-template-columns:minmax(0,1fr)}}
